@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<form method="POST">
+{% csrf_token %}
+<input name="amount" value="{{exp.amount}}"><br>
+<input name="category" value="{{exp.category}}"><br>
+<input type="date" name="date" value="{{exp.date}}"><br>
+<button>Update</button>
+</form>
+{% endblock %}

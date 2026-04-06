@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 class="mb-4">Dashboard</h2>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card text-center shadow">
+            <div class="card-body">
+                <h5>Add Expense</h5>
+                <a href="/add/" class="btn btn-primary">Add</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card text-center shadow">
+            <div class="card-body">
+                <h5>View Expenses</h5>
+                <a href="/view/" class="btn btn-success">View</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card text-center shadow">
+            <div class="card-body">
+                <h5>Monthly Report</h5>
+                <a href="/monthly/" class="btn btn-warning">View</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<br>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card text-center shadow">
+            <div class="card-body">
+                <h5>Yearly Report</h5>
+                <a href="/yearly/" class="btn btn-info">View</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card text-center shadow">
+            <div class="card-body">
+                <h5>Filter</h5>
+                <a href="/filter/" class="btn btn-secondary">Filter</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
