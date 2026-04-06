@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Tasks</h2>
+<ul class="list-group">
+{% for task in tasks %}
+<li class="list-group-item">
+  {{task.title}}
+  <a href="/edit/{{task.id}}" class="btn btn-sm btn-warning">Edit</a>
+  <a href="/delete/{{task.id}}" class="btn btn-sm btn-danger">Delete</a>
+</li>
+{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 class="mb-4">All Expenses</h2>
+
+<a href="/add/" class="btn btn-primary mb-3">+ Add Expense</a>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>Category</th>
+            <th>Amount</th>
+            <th>Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for e in data %}
+        <tr>
+            <td>{{ e.id }}</td>
+            <td>{{ e.category }}</td>
+            <td>₹{{ e.amount }}</td>
+            <td>{{ e.date|date:"d-m-Y" }}</td>
+
+            <!-- Completed Status -->
+            <td>
+                {% if e.completed %}
+                    <span class="badge bg-success">Done</span>
+                {% else %}
+                    <span class="badge bg-warning">Pending</span>
+                {% endif %}
+            </td>
+
+            <!-- Action Buttons -->
+            <td>
+                <a href="/edit/{{e.id}}/" class="btn btn-sm btn-info">Edit</a>
+                <a href="/delete/{{e.id}}/" class="btn btn-sm btn-danger">Delete</a>
+                <a href="/complete/{{e.id}}/" class="btn btn-sm btn-success">✔</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}

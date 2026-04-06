@@ -1,0 +1,80 @@
+/* Body Styling */
+body {
+    background-color: #f5f7fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h2 {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Card Style */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+}
+
+/* Task List */
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Completed Task */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Form Styling */
+input, textarea {
+    border-radius: 8px !important;
+}
+
+/* Dashboard Buttons */
+.dashboard-btns a {
+    margin-right: 10px;
+}
+
+/* Profile Box */
+.profile-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Hover Effects */
+.btn:hover {
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+/* Center Content */
+.center-box {
+    max-width: 500px;
+    margin: auto;
+}
+
+/* Footer (optional) */
+.footer {
+    text-align: center;
+    margin-top: 50px;
+    color: gray;
+}

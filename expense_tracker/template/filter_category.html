@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Filter Expenses</h2>
+
+<input list="categories" name="category" placeholder="Type or select category">
+
+<datalist id="categories">
+    <option value="Food">
+    <option value="Travel">
+    <option value="Shopping">
+    <option value="Electricity">
+    <option value="Stationary">
+</datalist>
+    <button type="submit">Filter</button>
+</form>
+
+<hr>
+
+{% for e in data %}
+    <p>₹{{e.amount}} - {{e.category}}</p>
+{% endfor %}
+
+{% endblock %}
